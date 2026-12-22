@@ -88,6 +88,10 @@ export const eu: Dict = {
   sent: 'Kateatuta',
   project: 'Proiektua',
   roundsShort: 'Txapak',
+  nowPlaying: {
+    clip: (n, total) => `Txapa ${n}/${total}`,
+    next: (phase) => `Hurrengoa: ${phase}`,
+  },
   repeat: 'Errepikatu',
   saved: 'Gordeta',
   saveWorkout: 'Entrenamendua gorde',

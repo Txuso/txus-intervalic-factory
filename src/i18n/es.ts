@@ -91,6 +91,10 @@ export const es: Dict = {
   sent: 'Encadenado',
   project: 'Proyecto',
   roundsShort: 'Chapas',
+  nowPlaying: {
+    clip: (n, total) => `Chapa ${n}/${total}`,
+    next: (phase) => `Siguiente: ${phase}`,
+  },
   repeat: 'Repetir',
   saved: 'Guardado',
   saveWorkout: 'Guardar entreno',

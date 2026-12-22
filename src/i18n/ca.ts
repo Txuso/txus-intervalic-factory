@@ -88,6 +88,10 @@ export const ca: Dict = {
   sent: 'Encadenat',
   project: 'Projecte',
   roundsShort: 'Xapes',
+  nowPlaying: {
+    clip: (n, total) => `Xapa ${n}/${total}`,
+    next: (phase) => `Següent: ${phase}`,
+  },
   repeat: 'Repetir',
   saved: 'Desat',
   saveWorkout: 'Desar entrenament',

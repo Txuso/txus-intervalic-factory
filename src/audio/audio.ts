@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import type { Settings } from '../domain/types'
+import { pauseNowPlaying, startNowPlaying } from './nowPlaying'
 
 let ctx: AudioContext | null = null
 let createdAt = 0
@@ -118,12 +119,15 @@ export function unlockAudio() {
 export function startKeepAlive() {
   active = true
   startLoop()
+  // El <audio> de silencio que muestra el entreno en el reproductor del sistema (pantalla de bloqueo)
+  startNowPlaying()
   notify()
 }
 
 export function stopKeepAlive() {
   active = false
   stopLoop()
+  pauseNowPlaying()
   notify()
 }
 

@@ -89,6 +89,8 @@ export interface Dict {
   sent: string
   project: string
   roundsShort: string
+  /** Reproductor del sistema (pantalla de bloqueo): "Chapa 3/6 · Siguiente: Reposa" */
+  nowPlaying: { clip: (n: number, total: number) => string; next: (phase: string) => string }
   repeat: string
   saved: string
   saveWorkout: string

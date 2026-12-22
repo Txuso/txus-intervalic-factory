@@ -88,6 +88,10 @@ export const en: Dict = {
   sent: 'Sent',
   project: 'Project',
   roundsShort: 'Clips',
+  nowPlaying: {
+    clip: (n, total) => `Clip ${n}/${total}`,
+    next: (phase) => `Next: ${phase}`,
+  },
   repeat: 'Repeat',
   saved: 'Saved',
   saveWorkout: 'Save workout',

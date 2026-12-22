@@ -6,6 +6,7 @@ import { randomGrade } from './domain/grades'
 import type { TimerConfig } from './domain/types'
 import { useTimerEngine } from './hooks/useTimerEngine'
 import { InstallHint } from './components/InstallHint'
+import { useNowPlaying } from './hooks/useNowPlaying'
 import { useWakeLock } from './hooks/useWakeLock'
 import { useT } from './i18n'
 import { shouldOfferInstall } from './install'
@@ -48,6 +49,7 @@ export default function App() {
     document.documentElement.dataset.rock = settings.rock
   }, [settings.rock])
   useWakeLock(settings.keepAwake && active)
+  useNowPlaying(timer.view, current, t, timer)
 
   // Primera visita desde el navegador del móvil: explica cómo instalarla (tras la pantalla de carga)
   const [installOpen, setInstallOpen] = useState(false)
